@@ -46,7 +46,7 @@
 ```text
 OnlineStore/
 ├── docs/
-│   └── Technical Specification.md   # Техническое задание на разработку ИС
+│   └── TechnicalSpecification.md   # Техническое задание на разработку ИС
 ├── OnlineStore.pro                  # Файл конфигурации сборки qmake
 ├── main.cpp                         # Точка входа в приложение
 ├── models.h                         # Модели данных (Product, Order, OrderItem)
