@@ -1,0 +1,18 @@
+# Временные файлы Qt Creator и сборки
+*.pro.user
+*.pro.user.*
+build-*
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile*
+
+# Локальные данные и резервные копии
+data/
+*.bak
